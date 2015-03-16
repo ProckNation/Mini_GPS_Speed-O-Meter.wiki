@@ -12,4 +12,6 @@ Here is a listing of switches that will be used in this project.  Most of the sw
 ## Switch Functions - Detailed
 
 ### SW1 - The Power Switch
-For this project, I am trying a different way to control the power. I am going to use a three position switch, On/Off/Auto. This is the first time I am using this design in a project. I am able to use this design because for the first time I am using the SparkFun PowerCell to power the project. The PowerCell has a soft switch 
+For this project, I am trying a different way to control the power. I am going to use a three position switch, On/Off/Auto. This is the first time I am using this design in a project. I am able to use this design because for the first time I am using the SparkFun PowerCell to power the project. The PowerCell has a soft switch pinout labeled EN. When EN is left unconnected it is pulled high by a pullup resistor on the PCB.  When you tie EN to low the PowerCell output is turned off.
+
+The way the three position power switch will work is that when switched all the way to the left the switch will tie together the EN pin and ground.  When switched to the middle it will tie EN to +5v.  When switched to the right an input from the Arduino will be tied to ground.
