@@ -3,14 +3,13 @@ Here is a listing of switches that will be used in this project.  Most of the sw
 
 ## Switch Names and Functions Listing Table
 
-| Name | Function | Detail | 
-| --- | --- | --- |
+| Name | Function |
+| --- | --- |
 | SW1 | Main power switch, three position |
 | SW2 | Bluetooth power switch, three throws |
+| SW3 | LCD backlight power switch |
 
-End of table
+## Switch Functions - Detailed
 
-ition. | This power switch is going to act unlike any power switch and have used or designed before. |
-
-End of table
-
+### SW1 - The Power Switch
+For this project, I am trying a different way to control the power. I am going to use a three position switch, On/Off/Auto. This is the first time I am using this design in a project. I am able to use this design because I am using 
