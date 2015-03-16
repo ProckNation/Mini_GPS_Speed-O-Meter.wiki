@@ -12,4 +12,4 @@ Here is a listing of switches that will be used in this project.  Most of the sw
 ## Switch Functions - Detailed
 
 ### SW1 - The Power Switch
-For this project, I am trying a different way to control the power. I am going to use a three position switch, On/Off/Auto. This is the first time I am using this design in a project. I am able to use this design because I am using 
+For this project, I am trying a different way to control the power. I am going to use a three position switch, On/Off/Auto. This is the first time I am using this design in a project. I am able to use this design because for the first time I am using the SparkFun PowerCell to power the project. The PowerCell has a soft switch 
